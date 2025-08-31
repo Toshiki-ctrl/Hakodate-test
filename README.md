@@ -1,0 +1,2 @@
+# Hakodate-test
+test
